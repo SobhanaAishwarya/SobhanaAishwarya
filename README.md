@@ -119,3 +119,7 @@ Customer churn and fraud detection on real-world datasets - preprocessing, featu
 ### Beyond code
 
 5-star Python on HackerRank · LeetCode 50 Days badge · LeetCode 100 Days badge ·  NSS volunteer (Photography Head, then Documentation Head) · speaks English, Telugu and Hindi.
+
+---
+
+© 2026 Kantapalli Sobhana Aishwarya. All rights reserved. Shared for portfolio viewing only; copying, reuse or redistribution without written permission is not allowed. See [LICENSE](LICENSE).
